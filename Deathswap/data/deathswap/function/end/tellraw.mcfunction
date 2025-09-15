@@ -1,0 +1,3 @@
+scoreboard players operation .point_temp ds_points = @s ds_points
+scoreboard players operation .sort_temp ds_sorting = @s ds_sorting
+tellraw @a [{"text": "#","color": "green"},{"score":{"name":".sort_temp","objective":"ds_sorting"},"color":"green"},{"text": " "},{"selector":"@s","color":"aqua"},{"text":" -","color":"green"},{"text":" "},{"score":{"name":".point_temp","objective":"ds_points"},"color":"aqua"},{"text":" Points","color":"green"}]

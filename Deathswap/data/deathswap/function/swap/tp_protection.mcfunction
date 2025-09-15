@@ -1,0 +1,1 @@
+$effect give @a[tag=ds_ingame] resistance $(tp_protection) 255 true

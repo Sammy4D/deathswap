@@ -1,0 +1,2 @@
+#$execute at @a[team=deathswap,limit=1,sort=random] run spreadplayers ~ ~ 0 $(spread_size) false @a[team=deathswap]
+$execute if score spreadplayers ds_settings matches 1 at @a[team=deathswap,limit=1,sort=random] run spreadplayers ~ ~ $(spread_distance) $(spread_size) false @a[team=deathswap]

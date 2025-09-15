@@ -1,0 +1,18 @@
+{
+    "criteria": {
+      "requirement": {
+        "trigger": "minecraft:using_item",
+        "conditions": {
+          "item": {
+            "components": {
+              "minecraft:custom_data": {"ds_vote_item": 1}
+            }
+          }
+        }
+      }
+    },
+    "rewards": {
+      "function": "deathswap:start/voting/start_sooner"
+    }
+  }
+  

@@ -1,0 +1,10 @@
+{
+    "pack": {
+        "description": "Deathswap by Sammy3D",
+        "pack_format": 57,
+        "supported_formats": {
+            "min_inclusive": 18,
+            "max_inclusive": 58
+        }
+    }
+}
