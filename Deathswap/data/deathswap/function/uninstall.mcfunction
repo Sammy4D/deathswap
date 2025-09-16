@@ -1,3 +1,4 @@
+scoreboard objectives remove Deathswap
 scoreboard objectives remove ds_id
 scoreboard objectives remove ds_kill_id
 scoreboard objectives remove ds_game
